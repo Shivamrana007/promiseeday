@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promise Day | Forever Promise</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body onload="initPage()">
+    <div id="canvas-container"></div>
+
+    <div class="main-content">
+        <div class="glass-card">
+            <div class="cute-tag">Page 7 of 8</div>
+            <h1 class="page-title">My Heart's Truest Promise</h1>
+            <p class="paragraph">
+                More than words can say, I promise you my devotion, my understanding, and my unconditional love. Through every season of life, I will be here, holding your hand, cherishing your heart, and loving you fiercely, always and forever.
+            </p>
+            
+            <button class="toggle-btn" onclick="toggleMessage('hiddenMsg7')">Seal This Eternal Promise</button>
+            <div id="hiddenMsg7" class="hidden-message">
+                I promise you my whole heart, forever and always.
+            </div>
+        </div>
+
+        <div class="navigation">
+            <a href="page6.html" class="nav-btn">Previous</a>
+            <a href="page8.html" class="nav-btn">Next Page</a>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+    <script src="lovebird.js"></script>
+    <script>
+        function toggleMessage(id) {
+            const msg = document.getElementById(id);
+            if (msg.style.display === 'block') {
+                msg.style.display = 'none';
+            } else {
+                msg.style.display = 'block';
+                triggerConfetti(['#ff69b4', '#ffe4e1']); // Hot pink and misty rose
+            }
+        }
+
+        function initPage() {
+            initLovebirds('canvas-container');
+        }
+    </script>
+</body>
+</html>

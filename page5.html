@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promise Day | Growth Together</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body onload="initPage()">
+    <div id="canvas-container"></div>
+
+    <div class="main-content">
+        <div class="glass-card">
+            <div class="cute-tag">Page 5 of 8</div>
+            <h1 class="page-title">Growing With You is My Privilege</h1>
+            <p class="paragraph">
+                It's a beautiful thing to grow not just individually, but together. You inspire me to be a better person, to learn, and to challenge myself. Thank you for every lesson, every encouragement, and for embracing every part of our shared journey.
+            </p>
+            
+            <button class="toggle-btn" onclick="toggleMessage('hiddenMsg5')">My Promise of Shared Growth</button>
+            <div id="hiddenMsg5" class="hidden-message">
+                I promise to always grow and evolve with you.
+            </div>
+        </div>
+
+        <div class="navigation">
+            <a href="page4.html" class="nav-btn">Previous</a>
+            <a href="page6.html" class="nav-btn">Next Page</a>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+    <script src="lovebird.js"></script>
+    <script>
+        function toggleMessage(id) {
+            const msg = document.getElementById(id);
+            if (msg.style.display === 'block') {
+                msg.style.display = 'none';
+            } else {
+                msg.style.display = 'block';
+                triggerConfetti(['#bada55', '#4CAF50']); // Green shades
+            }
+        }
+
+        function initPage() {
+            initLovebirds('canvas-container');
+        }
+    </script>
+</body>
+</html>

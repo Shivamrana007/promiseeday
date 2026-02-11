@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promise Day | Laughter & Joy</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body onload="initPage()">
+    <div id="canvas-container"></div>
+
+    <div class="main-content">
+        <div class="glass-card">
+            <div class="cute-tag">Page 4 of 8</div>
+            <h1 class="page-title">My Favorite Sound is Your Laughter</h1>
+            <p class="paragraph">
+                Your laughter is music to my ears, a melody that fills our home with joy and lightness. Thank you for bringing so much happiness and fun into my life. Every day is an adventure when I'm with you, filled with moments I'll forever cherish.
+            </p>
+            
+            <button class="toggle-btn" onclick="toggleMessage('hiddenMsg4')">Hear My Joyful Promise</button>
+            <div id="hiddenMsg4" class="hidden-message">
+                I promise to keep filling our lives with endless smiles!
+            </div>
+        </div>
+
+        <div class="navigation">
+            <a href="page3.html" class="nav-btn">Previous</a>
+            <a href="page5.html" class="nav-btn">Next Page</a>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+    <script src="lovebird.js"></script>
+    <script>
+        function toggleMessage(id) {
+            const msg = document.getElementById(id);
+            if (msg.style.display === 'block') {
+                msg.style.display = 'none';
+            } else {
+                msg.style.display = 'block';
+                triggerConfetti(['#ffea00', '#ff9f1c']); // Gold and orange
+            }
+        }
+
+        function initPage() {
+            initLovebirds('canvas-container');
+        }
+    </script>
+</body>
+</html>

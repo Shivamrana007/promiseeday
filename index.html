@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promise Day | Our Journey Begins</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body onload="initPage()">
+    <div id="canvas-container"></div>
+
+    <div class="main-content">
+        <div class="glass-card">
+            <div class="cute-tag">Page 1 of 8</div>
+            <h1 class="page-title">My Dearest Varsha Baby, Happy Promise Day!</h1>
+            <p class="paragraph">
+                Today isn't just about promises, it's about celebrating *us*. Every step of our journey, every shared smile, every quiet moment – it all leads to this. This little website is just for you, a small token of all the big promises I hold in my heart.
+            </p>
+            
+            <button class="toggle-btn" onclick="toggleMessage('hiddenMsg1')">Discover My First Promise</button>
+            <div id="hiddenMsg1" class="hidden-message">
+                I promise to always be your safe harbor.
+            </div>
+        </div>
+
+        <div class="navigation">
+            <a href="#" class="nav-btn disabled">Previous</a>
+            <a href="page2.html" class="nav-btn">Next Page</a>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+    <script src="lovebird.js"></script>
+    <script>
+        function toggleMessage(id) {
+            const msg = document.getElementById(id);
+            if (msg.style.display === 'block') {
+                msg.style.display = 'none';
+            } else {
+                msg.style.display = 'block';
+                triggerConfetti(['#ffda79', '#a29bfe']); // Yellow and purple confetti
+            }
+        }
+
+        // Initialize 3D lovebirds when the page loads
+        function initPage() {
+            initLovebirds('canvas-container');
+        }
+
+        // Clean up when leaving the page (optional, but good practice for SPAs)
+        // window.addEventListener('beforeunload', cleanupLovebirdScene); // Not strictly needed for multi-page but good to know
+    </script>
+</body>
+</html>

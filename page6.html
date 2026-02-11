@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promise Day | Future Dreams</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body onload="initPage()">
+    <div id="canvas-container"></div>
+
+    <div class="main-content">
+        <div class="glass-card">
+            <div class="cute-tag">Page 6 of 8</div>
+            <h1 class="page-title">Building Our Future, Hand in Hand</h1>
+            <p class="paragraph">
+                Every dream I have is somehow intertwined with you. I'm excited for all the adventures yet to come, the memories we'll create, and the beautiful life we'll continue to build together. Our future is bright because it's with you.
+            </p>
+            
+            <button class="toggle-btn" onclick="toggleMessage('hiddenMsg6')">My Promise of a Shared Future</button>
+            <div id="hiddenMsg6" class="hidden-message">
+                I promise to dream big with you, always!
+            </div>
+        </div>
+
+        <div class="navigation">
+            <a href="page5.html" class="nav-btn">Previous</a>
+            <a href="page7.html" class="nav-btn">Next Page</a>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+    <script src="lovebird.js"></script>
+    <script>
+        function toggleMessage(id) {
+            const msg = document.getElementById(id);
+            if (msg.style.display === 'block') {
+                msg.style.display = 'none';
+            } else {
+                msg.style.display = 'block';
+                triggerConfetti(['#6a0572', '#ab83a1']); // Dark purple and rose
+            }
+        }
+
+        function initPage() {
+            initLovebirds('canvas-container');
+        }
+    </script>
+</body>
+</html>
